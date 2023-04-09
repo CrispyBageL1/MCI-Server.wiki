@@ -1,6 +1,7 @@
-Welcome to the MCI-Server wiki!
-Slimefun:
-Androids
+# Welcome to the MCI-Server wiki!
+This is the MCI wiki for 
+## Slimefun:
+### Androids
 
 Androids can be crafted using the _Enhanced Crafting Table_. 
 Recipe of an android is - 
