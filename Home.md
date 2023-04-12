@@ -9,9 +9,7 @@ Depending on the types of fuel usage and efficiency, there are 3 basic types of 
 ### Normal Android
 
 Androids can be crafted using the **Enhanced Crafting Table**. 
-* Recipe of an android is -
-
-5 plastic sheets, 1 coal generator, 1 electric motor and 1 chest.
+* Recipe - 5 plastic sheets, 1 coal generator, 1 electric motor and 1 chest.
 
 ![2023-04-09_17 45 03](https://user-images.githubusercontent.com/130277177/230772498-caa3183b-4690-45ed-a334-06624bbd73db.png)
 
@@ -29,7 +27,7 @@ Androids can be crafted using the **Enhanced Crafting Table**.
 ![click on edit script](https://user-images.githubusercontent.com/130277177/230773319-96ec976a-cd9b-46ef-b844-0db6485dd943.png)
 
 
-3. Click on Add Command. Then u can choose the commands u want the android to perform. The list of available commands is given below-
+3. Click on Add Command. Then choose the commands you want the android to perform. The list of available commands is given below-
 
 
 ![Click on add commands](https://user-images.githubusercontent.com/130277177/230773455-6154205b-6149-4456-9324-65df63eccd81.png)
@@ -65,7 +63,7 @@ Androids can be crafted using the **Enhanced Crafting Table**.
 Note: The android must be facing the item/fuel interface to deposit the items in/get the fuel out of the interfaces.
 
 
-4. You can download and existing script made by other players or saved by you for the android to use.
+4. You can also download an existing script saved by you or other players for the android to use.
 
 
 ![Download](https://user-images.githubusercontent.com/130277177/230774366-9d7cb2dd-d0ab-4152-96ec-e8136835a23a.png)
