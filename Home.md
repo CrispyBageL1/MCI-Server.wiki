@@ -33,31 +33,9 @@ Androids can be crafted using the **Enhanced Crafting Table**.
 ![Click on add commands](https://user-images.githubusercontent.com/130277177/230773455-6154205b-6149-4456-9324-65df63eccd81.png)
 
 
-![Do nothing](https://user-images.githubusercontent.com/130277177/230774000-a6d7dc2e-27fc-46b1-b5d3-6df77c3cd09b.png)
 
+![Android gif](https://user-images.githubusercontent.com/130277177/232481470-2296e74f-7a4d-4b71-8d66-2587bfbea9ee.gif)
 
-![wait 0 5s](https://user-images.githubusercontent.com/130277177/230774004-0d303896-7574-4481-b78d-6e484333f2be.png)
-
-
-![move forward](https://user-images.githubusercontent.com/130277177/230774005-c48d1ff9-946d-4e37-8f68-a840bf2e7fd3.png)
-
-
-![Move up](https://user-images.githubusercontent.com/130277177/230774012-501d0afd-798f-4b65-97d2-3d60d6073cea.png)
-
-
-![move down](https://user-images.githubusercontent.com/130277177/230774017-6b6fe39b-7134-4da8-a26f-48afbfa9c1a4.png)
-
-
-![turn left](https://user-images.githubusercontent.com/130277177/230774028-3ee324e8-3e51-4e71-8fee-794f2032b935.png)
-
-
-![turn right](https://user-images.githubusercontent.com/130277177/230774031-15ad8a11-10b4-4282-b976-5938fbfd70d9.png)
-
-
-![item interface](https://user-images.githubusercontent.com/130277177/230774037-08962d90-6258-4da9-8813-e6fb4edcb483.png)
-
-
-![fuel interface](https://user-images.githubusercontent.com/130277177/230774044-2cc72440-4d90-4377-a09c-c6f383fdcb8d.png)
 
 
 Note: The android must be facing the item/fuel interface to deposit the items in/get the fuel out of the interfaces.
